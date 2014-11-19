@@ -12,8 +12,8 @@
 1. In your cloned project, go to _MFIblocks_ folder, open command-line and run **env.bat**.
 Run the following command in the command-line.   
 
-* `mvn install:install-file -Dfile=.original\src\main\resources\Classmexer\classmexer.jar -DgroupId=com.javamex -DartifactId=Classmexer -Dversion=0.03 -Dpackaging=jar`
+* `mvn install:install-file -Dfile=./original/src/main/resources/Classmexer/classmexer.jar -DgroupId=com.javamex -DartifactId=Classmexer -Dversion=0.03 -Dpackaging=jar`
 
-* `mvn install:install-file -Dfile=.original\src\main\resources\sbs\SBS.jar -DgroupId=org.enerj.core -DartifactId=SBS -Dversion=0.0.1 -Dpackaging=jar`
+* `mvn install:install-file -Dfile=./original/src/main/resources/sbs/SBS.jar -DgroupId=org.enerj.core -DartifactId=SBS -Dversion=0.0.1 -Dpackaging=jar`
 
-* `mvn install:install-file -Dfile=.original\src\main\resources\simmetrics\simmetrics.jar -DgroupId=uk.ac.shef.wit -DartifactId=simmetrics -Dversion=1.6.2 -Dpackaging=jar`.
+* `mvn install:install-file -Dfile=./original/src/main/resources/simmetrics/simmetrics.jar -DgroupId=uk.ac.shef.wit -DartifactId=simmetrics -Dversion=1.6.2 -Dpackaging=jar`.
