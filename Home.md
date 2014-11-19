@@ -1,4 +1,4 @@
-Welcome to the MFIBlocking wiki!
+#Welcome to the MFIBlocking wiki!
 
 In order to setup MFIB up and running follow the following links:
 
