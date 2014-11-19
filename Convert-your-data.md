@@ -2,12 +2,20 @@
 
 ## dataset adaptation
 
-In datasets where the true match is known this is signified by an column named "class" which will contain the same value (key) for matching tuples.
-This information is used to create a match file (out parameter 3 in the first stage of the algorithm).
-Obviously, the actual dataset used by the algorithm does not contain this information and it is disregarded after the match file is created.
-In order to imitate a situation in which two sources are integrated and to force the algorithm
-to disregard similarities between tuples in the same source, then an attribute names "source" has to appear in the dataset which
-will contain the identifier of the source the tuple originated from
+### mark the true matches
+1. Add a column named `class` which will contain the same value **for all matching tuples** in the dataset.
+1. The value can be what ever you want.
+
+This information is used to create a match file (3'd out parameter in create input algorithm).
+(Obviously, the actual dataset used by the MFIB does not contain this information and it is disregarded after the match file is created)
+
+### identify different sources
+In order to imitate a situation in which two sources are integrated and to force MFIB
+to disregard similarities between tuples in the same source, do as followed:
+
+1. Add an attribute names `source` to the dataset.
+1. For each record, it need to contain the identifier of the source the record originated from.
+1. if you have `N` sources, use `1...N` as identifiers.
 
 
 ## generate input files
