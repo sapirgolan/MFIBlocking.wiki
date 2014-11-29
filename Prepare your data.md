@@ -17,10 +17,14 @@ to disregard similarities between tuples in the same source, do as followed:
 1. For each record, it need to contain the identifier of the source the record originated from.
 1. if you have `N` sources, use `1...N` as identifiers.
 
+## mfib dir
+1. Create a folder for MFIB runs ( lets assume it is `c:\mfib` ).
+2. download the content <https://www.dropbox.com/sh/fqxv0krr06jpths/AABHTQuDacsG1z1-SVaCa8hGa?dl=0> to it.
 
 ## generate input files
 At first you have to generate the lexicon file and transform your dataset into a dataset of _q-gram ids_.  
-To do so you have to run `java -jar CreateFiles.jar <PARAMS>`  
+To do so you have to run `java -jar CreateFiles.jar <PARAMS>`  (the jar is placed in `c:\mfib`)
+
 The value of `<PARAMS>` is:
 
 
