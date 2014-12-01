@@ -10,7 +10,7 @@
 1. Extract `.\original\hyperic-sigar-1.6.4.rar` to `c:\mfib\hyperic-sigar-1.6.4`
 
 ## run
-Go to `original` folder and open command-line.
+Go to `mfib` dir and open command-line.
 
 1. run `java -jar ForkService.jar 7899`
 1. run `java -javaagent:classmexer.jar -Djava.library.path=./hyperic-sigar-1.6.4/sigar-bin/lib -Xmx4g -jar original-0.0.1.jar <PARAM>`
