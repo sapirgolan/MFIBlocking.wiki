@@ -1,7 +1,3 @@
-## mfib dir
-1. Create a folder for MFIB runs ( lets assume it is `c:\mfib` ).
-2. download the content <https://www.dropbox.com/sh/fqxv0krr06jpths/AABHTQuDacsG1z1-SVaCa8hGa?dl=0> to it.
-
 ## compile and build
 
 1. In your cloned project, go to _MFIblocks_ folder, open command-line and run `env.bat`.
