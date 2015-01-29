@@ -27,9 +27,12 @@ for example `1.5,2,3,5,10`.
 Every cluster must apply to the following rule:
 For each record `t` the following must apply `p*minsup >= #records that share any other block with t`. 
 * Print format: 
-1. [S,Data/Original.csv] - print blocks with original records from CSV and some statistics
-2. [N] - no block printing
-3. [B] - print only blocks with records ids
+   
+   [S,Data/Original.csv] - print blocks with original records from CSV and some statistics
+   
+   [N] - no block printing
+   
+   [B] - print only blocks with records ids
 
 An example:
 
