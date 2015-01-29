@@ -27,8 +27,10 @@ for example `1.5,2,3,5,10`.
 Every cluster must apply to the following rule:
 For each record `t` the following must apply `p*minsup >= #records that share any other block with t`. 
 * Print format: 
-[S,Data/Original.csv] - print blocks with original records from CSV and some statistics
-[N] - no block printing
-[B] - print only blocks with records ids
+1. [S,Data/Original.csv] - print blocks with original records from CSV and some statistics
+2. [N] - no block printing
+3. [B] - print only blocks with records ids
+
 An example:
+
 `java -javaagent:classmexer.jar -Djava.library.path=./hyperic-sigar-1.6.4/sigar-bin/lib -Xmx4g -jar original-0.0.1.jar SPARK datasets/lexicon.txt datasets/ids.txt 0,0.05,0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6,0.65,0.7,0.75,0.8,0.85,0.9,0.95,1 datasets/matching.txt datasets/NoSW.txt 2 MFI 1.5,2,3,5,10,20` N
