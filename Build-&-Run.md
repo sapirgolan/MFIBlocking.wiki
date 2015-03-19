@@ -26,13 +26,10 @@ This is the minimum score each cluster must have. cluster whose score is below t
 for example `1.5,2,3,5,10`.
 Every cluster must apply to the following rule:
 For each record `t` the following must apply `p*minsup >= #records that share any other block with t`. 
-* Print format: 
-   
-   [S,Data/Original.csv] - print blocks with original records from CSV and some statistics
-   
-   [N] - no block printing
-   
-   [B] - print only blocks with records ids
+* Print format:
+`[S,Data/Original.csv] - print blocks with original records from CSV and some statistics.
+ [N] - no block printing.
+ [B] - print only blocks with records ids`
 
 An example:
 
