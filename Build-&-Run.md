@@ -2,6 +2,7 @@
 
 1. In your cloned project, go to _MFIblocks_ folder, open command-line and run `env.bat`.
 1. run `mvn clean install` (if some tests fail, run `mvn clean install -DskipTests=true`)
+1. by default the JAR artifact is copied to: `.\original\target` and to `env.TMP` which on windows is `C:\Users\YourUser\AppData\Local\Temp`. on Build you can copy it to another location: `mvn clean install -Djar.destination=your\dir\path`
 1. Go To `.\original\target` and copy `original-0.0.1.jar` to MFIB folder.
 1. Extract `.\original\hyperic-sigar-1.6.4.rar` to `c:\mfib\hyperic-sigar-1.6.4`
 
