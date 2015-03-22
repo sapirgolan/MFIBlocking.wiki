@@ -10,7 +10,7 @@
 Go to `mfib` dir and open command-line.
 
 1. run `java -jar ForkService.jar 7899`
-1. run `java -javaagent:classmexer.jar -Djava.library.path=./hyperic-sigar-1.6.4/sigar-bin/lib -Xmx4g -jar original-0.0.1.jar <PARAM>`
+1. run `java -javaagent:classmexer.jar -Djava.library.path=./hyperic-sigar-1.6.4/sigar-bin/lib -cp original-0.0.1.jar fimEntityResolution.BottomUp <PARAM>`
 
 where `<PARAM>` are:
 * SPARK or anything else
