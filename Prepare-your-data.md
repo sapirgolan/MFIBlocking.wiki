@@ -29,6 +29,7 @@ The value of `<PARAMS>` is:
 
 
 1. [_Input_] Path to the your dataset in **csv** format.
+   *Due to a bug* please make sure to duplicate the first column that contain any relevant data.
 1. [_Output_] Path to where the item ids dataset will be created.
 1. [_Output_] Path to the generated matching file which will contain a line per cluster of matching tuples.
 1. [_Input_] A properties files specifying certain information about the attributes in the dataset. (As an example see file DS_weights.properties).
